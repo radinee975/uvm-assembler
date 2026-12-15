@@ -1,0 +1,18 @@
+; BSWAP для вектора длины 5 (исходные значения 0x12, 0x34, 0x56, 0x78, 0x9A)
+LOAD_CONST A, 0, 0x12
+MEM_WRITE A, 0x12, 0
+LOAD_CONST A, 0, 0x34
+MEM_WRITE A, 0x34, 1
+LOAD_CONST A, 0, 0x56
+MEM_WRITE A, 0x56, 2
+LOAD_CONST A, 0, 0x78
+MEM_WRITE A, 0x78, 3
+LOAD_CONST A, 0, 0x9A
+MEM_WRITE A, 0x9A, 4
+
+; BSWAP для каждого элемента
+BSWAP A, 0, 0
+BSWAP A, 0, 1
+BSWAP A, 0, 2
+BSWAP A, 0, 3
+BSWAP A, 0, 4
